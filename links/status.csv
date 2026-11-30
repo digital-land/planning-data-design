@@ -167,15 +167,15 @@ https://github.com/digital-land/planning-application-data-specification?tab=read
 https://github.com/digital-land/planning-data-design/issues/69,2026-11-11,ok,2026-11-11,0,,
 https://github.com/orgs/digital-land/projects/36/views/1,2026-11-11,ok,2026-11-11,0,,
 https://github.com/orgs/digital-land/projects/36/views/1?pane=issue&itemId=137392676&issue=digital-land%7Cplanning-data-design%7C134,2026-11-11,ok,2026-11-11,0,,
-https://historicengland.org.uk/content/data-downloads-gis/battlefields/,2026-11-23,not_public,,2,2026-11-11,HTTP 403
-https://historicengland.org.uk/content/data-downloads-gis/parks-and-gardens/,2026-11-23,not_public,,2,2026-11-11,HTTP 403
-https://historicengland.org.uk/images-books/photos/results/?search=archaeological+remains&searchType=HE+Archive+New,2026-11-23,not_public,,2,2026-11-11,HTTP 403
-https://historicengland.org.uk/images-books/publications/dsg-battlefields/heag072-battlefields-rsg/,2026-11-23,not_public,,2,2026-11-11,HTTP 403
-https://historicengland.org.uk/listing/apply-for-listing/listing-process/,2026-11-23,not_public,,2,2026-11-11,HTTP 403
-https://historicengland.org.uk/listing/protect-historic-places/building-preservation-notices-and-certificates-of-immunity/,2026-11-23,not_public,,2,2026-11-11,HTTP 403
-https://historicengland.org.uk/listing/the-list/data-downloads,2026-11-23,not_public,,2,2026-11-11,HTTP 403
-https://historicengland.org.uk/services-skills/our-planning-services/greater-london-archaeology-advisory-service/greater-london-archaeological-priority-areas/,2026-11-23,not_public,,2,2026-11-11,HTTP 403
-https://historicengland.org.uk/terms/website-terms-conditions/open-data-hub/,2026-11-23,not_public,,2,2026-11-11,HTTP 403
+https://historicengland.org.uk/content/data-downloads-gis/battlefields/,2026-11-30,not_public,,3,2026-11-11,HTTP 403
+https://historicengland.org.uk/content/data-downloads-gis/parks-and-gardens/,2026-11-30,not_public,,3,2026-11-11,HTTP 403
+https://historicengland.org.uk/images-books/photos/results/?search=archaeological+remains&searchType=HE+Archive+New,2026-11-30,not_public,,3,2026-11-11,HTTP 403
+https://historicengland.org.uk/images-books/publications/dsg-battlefields/heag072-battlefields-rsg/,2026-11-30,not_public,,3,2026-11-11,HTTP 403
+https://historicengland.org.uk/listing/apply-for-listing/listing-process/,2026-11-30,not_public,,3,2026-11-11,HTTP 403
+https://historicengland.org.uk/listing/protect-historic-places/building-preservation-notices-and-certificates-of-immunity/,2026-11-30,not_public,,3,2026-11-11,HTTP 403
+https://historicengland.org.uk/listing/the-list/data-downloads,2026-11-30,not_public,,3,2026-11-11,HTTP 403
+https://historicengland.org.uk/services-skills/our-planning-services/greater-london-archaeology-advisory-service/greater-london-archaeological-priority-areas/,2026-11-30,not_public,,3,2026-11-11,HTTP 403
+https://historicengland.org.uk/terms/website-terms-conditions/open-data-hub/,2026-11-30,not_public,,3,2026-11-11,HTTP 403
 https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/lawful-basis/a-guide-to-lawful-basis/public-task/,2026-11-11,ok,2026-11-11,0,,
 https://ico.org.uk/for-the-public/online/cookies/,2026-11-11,ok,2026-11-11,0,,
 https://json-schema.org/,2026-11-11,ok,2026-11-11,0,,
@@ -210,7 +210,7 @@ https://osdatahub.os.uk/downloads/open/OpenTOID,2026-11-11,ok,2026-11-11,0,,
 https://osdatahub.os.uk/downloads/open/OpenUPRN,2026-11-11,ok,2026-11-11,0,,
 https://osdatahub.os.uk/downloads/open/OpenUSRN,2026-11-11,ok,2026-11-11,0,,
 https://osdatahub.os.uk/downloads/open/Radon_Indicative_Atlas,2026-11-11,ok,2026-11-11,0,,
-https://provide.planning.data.gov.uk/,2026-11-23,failing,,2,2026-11-11,HTTP 503
+https://provide.planning.data.gov.uk/,2026-11-30,broken,,3,2026-11-11,HTTP 503
 https://public.tableau.com/views/SWHertsDigitalPlacePortrait/DASH_RiversandSurfaceWater?%3AshowVizHome=no,2026-11-11,ok,2026-11-11,0,,
 https://publications.parliament.uk/pa/cm199798/cmselect/cmenvtra/560-iii/560iii02.htm,2026-11-11,ok,2026-11-11,0,,
 https://publications.parliament.uk/pa/cm199798/cmselect/cmenvtra/560/56010.htm,2026-11-11,ok,2026-11-11,0,,
@@ -227,7 +227,7 @@ https://www.bgs.ac.uk/datasets/geoclimate-shrink-swell/,2026-11-16,ok,2026-11-16
 https://www.bgs.ac.uk/datasets/radon-data-indicative-atlas-of-radon/,2026-11-11,ok,2026-11-11,0,,
 https://www.bgs.ac.uk/download/radon-potential-indicative-atlas-data-for-great-britain/,2026-11-11,ok,2026-11-11,0,,
 https://www.birmingham.gov.uk/downloads/download/224/authority_monitoring_reports,2026-11-11,ok,2026-11-11,0,,
-https://www.brighton-hove.gov.uk/sites/default/files/2024-11/List%20of%20Assets%20of%20Community%20Value%20%201%20Nov%2024_.pdf,2026-11-23,failing,,2,2026-11-11,too many redirects
+https://www.brighton-hove.gov.uk/sites/default/files/2024-11/List%20of%20Assets%20of%20Community%20Value%20%201%20Nov%2024_.pdf,2026-11-30,not_public,,3,2026-11-11,HTTP 403
 https://www.camden.gov.uk/assets-of-community-value,2026-11-11,ok,2026-11-11,0,,
 https://www.cornwall.gov.uk/media/fuub1q3t/cornwall-5-year-housing-land-supply-statement-2024.pdf,2026-11-11,ok,2026-11-11,0,,
 https://www.cornwall.gov.uk/planning-and-building-control/planning-policy/adopted-plans/register-of-brownfield-land/,2026-11-11,ok,2026-11-11,0,,
