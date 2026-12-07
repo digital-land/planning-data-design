@@ -1,6 +1,6 @@
 # Outbound link report
 
-## Broken (1)
+## Broken (2)
 
 ### provide.planning.data.gov.uk
 
@@ -8,8 +8,14 @@
   - ` HTTP 503 `
   - web archive: https://webarchive.nationalarchives.gov.uk/ukgwa/*/https://provide.planning.data.gov.uk/
   - used in `roadmap.md`
+### www.brighton-hove.gov.uk
 
-## Not public (needs a sign in) (10)
+- https://www.brighton-hove.gov.uk/sites/default/files/2024-11/List%20of%20Assets%20of%20Community%20Value%20%201%20Nov%2024_.pdf
+  - ` too many redirects `
+  - web archive: https://webarchive.nationalarchives.gov.uk/ukgwa/*/https://www.brighton-hove.gov.uk/sites/default/files/2024-11/List%20of%20Assets%20of%20Community%20Value%20%201%20Nov%2024_.pdf
+  - used in `consideration/assets-of-community-value.md`
+
+## Not public (needs a sign in) (9)
 
 A 403 can also mean the site refuses automated checks. Open those links in a private browser window to confirm.
 
@@ -43,11 +49,6 @@ A 403 can also mean the site refuses automated checks. Open those links in a pri
 - https://historicengland.org.uk/terms/website-terms-conditions/open-data-hub/
   - ` HTTP 403 `
   - used in `consideration/certificate-of-immunity.md`
-### www.brighton-hove.gov.uk
-
-- https://www.brighton-hove.gov.uk/sites/default/files/2024-11/List%20of%20Assets%20of%20Community%20Value%20%201%20Nov%2024_.pdf
-  - ` HTTP 403 `
-  - used in `consideration/assets-of-community-value.md`
 
 ## Moved (permanent redirect) (3)
 
