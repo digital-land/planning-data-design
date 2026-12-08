@@ -8,7 +8,7 @@ datasets:
 - tree-preservation-zone-type
 - tree-preservation-zone
 - tree
-frequency_of_updates: Ad hoc
+frequency_of_updates: Annually
 legislation:
   text: The Town and Country Planning (Tree Preservation)(England) Regulations 2012
   url: https://www.legislation.gov.uk/uksi/2012/605/contents/made

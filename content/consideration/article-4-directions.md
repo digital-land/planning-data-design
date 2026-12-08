@@ -7,7 +7,7 @@ datasets:
 - article-4-direction-area
 - article-4-direction-rule
 - article-4-direction
-frequency_of_updates: Ad hoc
+frequency_of_updates: Annually
 legislation:
   text: Town and Country Planning (General Permitted Development) (England) Order 2015
   url: https://www.legislation.gov.uk/uksi/2015/596/contents/made

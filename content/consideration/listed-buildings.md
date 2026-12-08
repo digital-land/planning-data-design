@@ -7,7 +7,7 @@ datasets:
 - listed-building-grade
 - listed-building-outline
 - listed-building
-frequency_of_updates: Fortnightly
+frequency_of_updates: Annually
 legislation:
   text: Planning (Listed Buildings and Conservation Areas) Act 1990
   url: https://www.legislation.gov.uk/ukpga/1990/9/contents
