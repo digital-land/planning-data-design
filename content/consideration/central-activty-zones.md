@@ -4,7 +4,7 @@ description: Central areas of London with implications for planning designated b
 template: consideration
 stage: On the platform
 datasets:
-- central-activites-zone
+- central-activities-zone
 frequency_of_updates: Ad hoc
 useful_links:
 - text: Central Activities Zone
