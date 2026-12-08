@@ -7,7 +7,7 @@ datasets:
 - conservation-area
 - conservation-area-document
 - conservation-area-document-type
-frequency_of_updates: Ad hoc
+frequency_of_updates: Annually
 legislation:
   text: Planning (Listed Building and Conservation Areas) Act 1990, Part II
   url: https://www.legislation.gov.uk/ukpga/1990/9/part/II
