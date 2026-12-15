@@ -16,7 +16,7 @@ RUN mkdir -p application/static/stylesheets \
     && npm run postinstall
 
 # the final stage is Python only: no node, no compilers, no git, no pip cache
-FROM python:3.13-slim@sha256:e48f59cdba69a3cbd9ed2cf0f348d90d45a8d350d98134cf1070bc106ee9ed90
+FROM python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7
 WORKDIR /code
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
