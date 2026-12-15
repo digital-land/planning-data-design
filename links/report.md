@@ -15,10 +15,15 @@
   - web archive: https://webarchive.nationalarchives.gov.uk/ukgwa/*/https://www.brighton-hove.gov.uk/sites/default/files/2024-11/List%20of%20Assets%20of%20Community%20Value%20%201%20Nov%2024_.pdf
   - used in `consideration/assets-of-community-value.md`
 
-## Not public (needs a sign in) (9)
+## Not public (needs a sign in) (10)
 
 A 403 can also mean the site refuses automated checks. Open those links in a private browser window to confirm.
 
+### bills.parliament.uk
+
+- https://bills.parliament.uk/bills/3569
+  - ` HTTP 403 `
+  - used in `consideration/3g-4g-5g-coverage.md`
 ### historicengland.org.uk
 
 - https://historicengland.org.uk/content/data-downloads-gis/battlefields/
@@ -65,3 +70,17 @@ A 403 can also mean the site refuses automated checks. Open those links in a pri
 - https://www.gov.uk/guidance/national-planning-policy-framework/4-decision-making
   - replace with ` https://www.gov.uk/guidance/national-planning-policy-framework `
   - used in `consideration/local-area-requirements.md`
+
+## Failing, will be retried (3)
+
+### environment.data.gov.uk
+
+- https://environment.data.gov.uk/arcgis/rest/services/EA/FloodMapForPlanningRiversAndSeaFloodZone2/MapServer/0
+  - ` HTTP 429 `
+  - used in `consideration/flood-risk-zones-2.md`
+- https://environment.data.gov.uk/dataset/9fede91f-5acd-4fd2-9bd8-98153fa3c2ff
+  - ` HTTP 429 `
+  - used in `consideration/coastal-erosion-risk.md`
+- https://environment.data.gov.uk/flood-monitoring/doc/rainfall
+  - ` HTTP 429 `
+  - used in `consideration/rainfall-data.md`
